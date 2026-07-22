@@ -1,0 +1,178 @@
+{
+  "execution_seconds_before_notebooks": 346.1398896000028,
+  "package_versions": {
+    "python": "3.11.9",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.16.3",
+    "lightgbm": "4.6.0",
+    "torch": "2.9.1+cpu",
+    "matplotlib": "3.10.7",
+    "seaborn": "0.13.2",
+    "pyyaml": "6.0.3"
+  },
+  "dataset_rows": 181440,
+  "fault_rate": 0.009887566137566138,
+  "feature_count": 32,
+  "feature_columns": [
+    "motor_current",
+    "battery_soc",
+    "imu_x",
+    "imu_y",
+    "imu_z",
+    "rssi",
+    "gps_fix_quality",
+    "motor_current_roll_mean_25min",
+    "motor_current_roll_std_25min",
+    "battery_soc_roll_mean_25min",
+    "battery_soc_roll_std_25min",
+    "imu_x_roll_mean_25min",
+    "imu_x_roll_std_25min",
+    "imu_y_roll_mean_25min",
+    "imu_y_roll_std_25min",
+    "imu_z_roll_mean_25min",
+    "imu_z_roll_std_25min",
+    "rssi_roll_mean_25min",
+    "rssi_roll_std_25min",
+    "gps_fix_quality_roll_mean_25min",
+    "gps_fix_quality_roll_std_25min",
+    "motor_current_to_soc_ratio",
+    "imu_magnitude",
+    "motor_current_fleet_z",
+    "battery_soc_fleet_z",
+    "imu_magnitude_fleet_z",
+    "rssi_fleet_z",
+    "gps_fix_quality_fleet_z",
+    "motor_current_adf_nonstationary_prev_day",
+    "motor_current_fft_energy_low",
+    "motor_current_fft_energy_mid",
+    "motor_current_fft_energy_high"
+  ],
+  "outer_fold_signature": [
+    {
+      "fold": 1,
+      "train_head": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "test_head": [
+        2,
+        4,
+        10,
+        25,
+        29
+      ],
+      "n_train": 145152,
+      "n_test": 36288
+    },
+    {
+      "fold": 2,
+      "train_head": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_head": [
+        0,
+        15,
+        18,
+        19,
+        28
+      ],
+      "n_train": 145152,
+      "n_test": 36288
+    },
+    {
+      "fold": 3,
+      "train_head": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_head": [
+        14,
+        21,
+        22,
+        23,
+        39
+      ],
+      "n_train": 145152,
+      "n_test": 36288
+    },
+    {
+      "fold": 4,
+      "train_head": [
+        0,
+        2,
+        4,
+        5,
+        9
+      ],
+      "test_head": [
+        1,
+        3,
+        6,
+        7,
+        8
+      ],
+      "n_train": 145152,
+      "n_test": 36288
+    },
+    {
+      "fold": 5,
+      "train_head": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_head": [
+        5,
+        9,
+        16,
+        17,
+        20
+      ],
+      "n_train": 145152,
+      "n_test": 36288
+    }
+  ],
+  "validations": {
+    "python_version": "3.11.9",
+    "python_executable": "C:\\Users\\jiash\\.openclaw\\workspace\\jiashu-ingen-ai-research\\.venv311\\Scripts\\python.exe",
+    "feature_count": 32,
+    "duplicate_features": [],
+    "nan_count_after_inf_replacement_before_fill": 0,
+    "leakage_features_present": [],
+    "fault_columns_excluded": true,
+    "correct_25min_feature_names": true,
+    "rolling_features_current_or_past_only": true,
+    "fleet_relative_features_exclude_current_rover": true,
+    "fixed_random_seeds": {
+      "python_numpy_torch": 42,
+      "neural_repeats": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ]
+    },
+    "classification_thresholds": "selected from training-only inner OOF scores for LightGBM and validation-only scores for MLP",
+    "xgboost_scale_pos_weight": "Week 2 script patched to compute scale_pos_weight inside each outer training split",
+    "outer_test_fold_not_used_for_selection": true
+  },
+  "hyperparameter_stable_region": "n_estimators=200, max_depth=3; n_estimators=100, max_depth=5; n_estimators=200, max_depth=5; n_estimators=100, max_depth=7; n_estimators=200, max_depth=7",
+  "best_grid_auroc": 0.9561249157629188,
+  "synthetic_data_notice": "All results are synthetic-data evidence, not measured robot performance.",
+  "execution_seconds_total": 716.9378803
+}

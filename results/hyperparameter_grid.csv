@@ -1,0 +1,55 @@
+n_estimators,max_depth,fold,auroc,protocol
+50,3,1,0.9245135637731343,same outer folds; no test-fold parameter selection
+50,3,2,0.9334431315366557,same outer folds; no test-fold parameter selection
+50,3,3,0.9333843650635332,same outer folds; no test-fold parameter selection
+50,3,4,0.9273558397554569,same outer folds; no test-fold parameter selection
+50,3,5,0.9230649568775806,same outer folds; no test-fold parameter selection
+50,3,0,0.9283523714012721,mean_across_5_outer_folds
+50,5,1,0.936452436223756,same outer folds; no test-fold parameter selection
+50,5,2,0.9463491948799363,same outer folds; no test-fold parameter selection
+50,5,3,0.9457000114199229,same outer folds; no test-fold parameter selection
+50,5,4,0.9419724493780717,same outer folds; no test-fold parameter selection
+50,5,5,0.9340060259668733,same outer folds; no test-fold parameter selection
+50,5,0,0.9408960235737119,mean_across_5_outer_folds
+50,7,1,0.9410707816409001,same outer folds; no test-fold parameter selection
+50,7,2,0.9503906303603571,same outer folds; no test-fold parameter selection
+50,7,3,0.9529861237471519,same outer folds; no test-fold parameter selection
+50,7,4,0.9435619351722071,same outer folds; no test-fold parameter selection
+50,7,5,0.9371042130366831,same outer folds; no test-fold parameter selection
+50,7,0,0.9450227367914599,mean_across_5_outer_folds
+100,3,1,0.937938838243823,same outer folds; no test-fold parameter selection
+100,3,2,0.9465525129218404,same outer folds; no test-fold parameter selection
+100,3,3,0.9446458587351673,same outer folds; no test-fold parameter selection
+100,3,4,0.9367480478948307,same outer folds; no test-fold parameter selection
+100,3,5,0.9349790840198531,same outer folds; no test-fold parameter selection
+100,3,0,0.9401728683631028,mean_across_5_outer_folds
+100,5,1,0.9440484834726741,same outer folds; no test-fold parameter selection
+100,5,2,0.9546089467226101,same outer folds; no test-fold parameter selection
+100,5,3,0.9510645841213764,same outer folds; no test-fold parameter selection
+100,5,4,0.9482789137443849,same outer folds; no test-fold parameter selection
+100,5,5,0.9447472657890511,same outer folds; no test-fold parameter selection
+100,5,0,0.9485496387700193,mean_across_5_outer_folds
+100,7,1,0.9473211412010006,same outer folds; no test-fold parameter selection
+100,7,2,0.9581115215546973,same outer folds; no test-fold parameter selection
+100,7,3,0.9621367148502646,same outer folds; no test-fold parameter selection
+100,7,4,0.9523734948941006,same outer folds; no test-fold parameter selection
+100,7,5,0.9447974266176926,same outer folds; no test-fold parameter selection
+100,7,0,0.9529480598235512,mean_across_5_outer_folds
+200,3,1,0.9438297154460799,same outer folds; no test-fold parameter selection
+200,3,2,0.9518805697804963,same outer folds; no test-fold parameter selection
+200,3,3,0.9524346647454114,same outer folds; no test-fold parameter selection
+200,3,4,0.944695709450494,same outer folds; no test-fold parameter selection
+200,3,5,0.9422313939957875,same outer folds; no test-fold parameter selection
+200,3,0,0.9470144106836539,mean_across_5_outer_folds
+200,5,1,0.948033342299661,same outer folds; no test-fold parameter selection
+200,5,2,0.9573392618729403,same outer folds; no test-fold parameter selection
+200,5,3,0.9538365319841957,same outer folds; no test-fold parameter selection
+200,5,4,0.9507823810050633,same outer folds; no test-fold parameter selection
+200,5,5,0.9465254555351388,same outer folds; no test-fold parameter selection
+200,5,0,0.9513033945393998,mean_across_5_outer_folds
+200,7,1,0.9507665432630488,same outer folds; no test-fold parameter selection
+200,7,2,0.9615799839221753,same outer folds; no test-fold parameter selection
+200,7,3,0.9645262154678165,same outer folds; no test-fold parameter selection
+200,7,4,0.9552977859227317,same outer folds; no test-fold parameter selection
+200,7,5,0.9484540502388221,same outer folds; no test-fold parameter selection
+200,7,0,0.9561249157629188,mean_across_5_outer_folds

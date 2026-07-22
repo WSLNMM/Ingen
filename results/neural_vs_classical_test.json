@@ -1,0 +1,14 @@
+{
+  "comparison": "MLP vs LightGBM",
+  "metric": "auroc",
+  "paired_unit": "five outer folds; MLP score is the mean across five seeds within each fold",
+  "n_pairs": 5,
+  "mlp_mean_auroc": 0.9408352540473665,
+  "lightgbm_mean_auroc": 0.9474989315301693,
+  "absolute_auroc_difference_mlp_minus_lightgbm": -0.006663677482802832,
+  "relative_pct_auroc_difference_mlp_minus_lightgbm": -0.7032912925866085,
+  "t_statistic": -3.2187780732405704,
+  "p_value": 0.03231801310030334,
+  "significant_at_0_05": true,
+  "interpretation": "MLP is significantly worse than LightGBM on fold-level mean AUROC"
+}

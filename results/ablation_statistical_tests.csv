@@ -1,0 +1,6 @@
+comparison,metric,t_statistic,p_value,significant_at_0_05,interpretation
+Full feature set vs Raw sensor channels only,auroc,13.33158096627493,0.0001830237458863215,True,p <= 0.05
+Full feature set vs Full without rolling mean/std,auroc,6.817675644294211,0.00241962608326338,True,p <= 0.05
+Full feature set vs Full without fleet-relative z-scores,auroc,5.35651894745986,0.005859971650145102,True,p <= 0.05
+Full feature set vs Full without FFT energy,auroc,4.20467373490041,0.013644435770045446,True,p <= 0.05
+Full feature set vs PCA 10 components,auroc,10.754459532386663,0.00042380825760200225,True,p <= 0.05
